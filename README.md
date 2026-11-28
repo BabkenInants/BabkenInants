@@ -31,7 +31,7 @@ Unity game developer focused on C# and gameplay programming. I build games indep
 ![Unity Play](https://img.shields.io/badge/Unity%20Play-%23000000.svg?style=flat&logo=unity&logoColor=white)
 ![GithubPages](https://img.shields.io/badge/Github%20Pages-121013?style=flat&logo=github&logoColor=white) 
 ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=flat&logo=notion&logoColor=white)
-![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=flat&logo=Trello&logoColor=white) 
+![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=flat&logo=Trello&logoColor=white)  
 • Additional Technologies
 ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat&logo=numpy&logoColor=white) 
 ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat&logo=pandas&logoColor=white)
