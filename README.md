@@ -45,6 +45,8 @@ Unity game developer focused on C# and gameplay programming. I build games indep
 ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=flat&logo=Flutter&logoColor=white) 
 
 # GitHub Stats:
-![](https://streak-stats.demolab.com/?user=babkeninants&theme=dark&hide_border=true)<br/>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=babkeninants&theme=dark&hide_border=true" alt="GitHub Streak" />
+</p>
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
